@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Navigate, Route, Routes } from "react-router-d
 import axios from "axios";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import { Context } from "./main";
+import { Context } from "./context.jsx";
 import Login from "./components/Login";
 import Dashboard from "./components/Dashboard";
 import Loading from "./components/Loading";
