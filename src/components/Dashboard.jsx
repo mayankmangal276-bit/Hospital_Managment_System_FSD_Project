@@ -1,7 +1,7 @@
 import { useContext, useEffect, useMemo, useState } from "react";
 import axios from "axios";
 import { toast } from "react-toastify";
-import { Context } from "../main";
+import { Context } from "../context";
 
 const Dashboard = () => {
   const { user, setIsAuthenticated, setUser } = useContext(Context);
